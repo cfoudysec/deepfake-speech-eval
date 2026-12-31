@@ -1,0 +1,34 @@
+Evaluating Synthetic Speech Detection for Financial Fraud Prevention
+
+Detector Information
+Model: LFCC-GMM
+Threshold: 0.0
+
+Data Preparation Results
+Metadata records: 611829
+Detector score records: 611829
+Evaluation records: 533928
+Invalid metadata records: 0
+Invalid score records: 0
+Unmatched records: 0
+
+Detector Performance Results
+False-positive rate: 10.64%
+False-negative rate: 54.52%
+
+Classification Threshold Analysis
+Thresholds evaluated: 51
+Minimum threshold: -75.080205
+Maximum threshold: 3.431150
+
+Audio Codec Comparison
+   codec  total_spoof  missed_spoof  false_negative_rate
+high_m4a        52950         25529            48.213409
+high_mp3        52940         29115            54.996222
+high_ogg        63624         34736            54.595750
+ low_m4a        52895         28801            54.449381
+ low_mp3        52858         27612            52.238072
+ low_ogg        63624         44555            70.028606
+  mp3m4a        63624         29483            46.339432
+ nocodec        52920         28460            53.779289
+  oggm4a        63624         34711            54.556457

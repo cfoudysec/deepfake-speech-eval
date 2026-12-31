@@ -47,7 +47,7 @@ This project uses existing research data and detector scores. It does not train 
 
 ### Data Attribution and Licensing
 
-The original research data and baseline detector scores are credited to the ASVspoof 2021 Challenge organizers. The official ASVspoof website identifies the 2021 speech databases as available under the Open Data Commons Attribution License. The separate evaluation metadata and baseline score archive is not redistributed here; obtain it from the official source and follow its applicable terms. Small test fixtures include sample records adapted from the ASVspoof evaluation data.
+The original research data and baseline detector scores are credited to the ASVspoof 2021 Challenge organizers. The official ASVspoof website identifies the 2021 speech databases as available under the Open Data Commons Attribution License. The separate evaluation metadata and baseline score archive is not redistributed here; obtain it from the official source and follow its applicable terms. The test fixtures use invented recording IDs, metadata and scores in the same file formats.
 
 This application is intended for research and educational purposes.
 
@@ -133,4 +133,4 @@ The ASVspoof 2021 research challenge provided the dataset used in this project.
 
 ## License
 
-The project software and associated original documentation are available under the [MIT License](LICENSE), to the extent the author holds the rights to license them. Third-party research data, including ASVspoof-derived fixture records, is excluded from this grant and remains subject to its original terms.
+The project software and associated original documentation are available under the [MIT License](LICENSE), to the extent the author holds the rights to license them. Third-party research data is excluded from this grant and remains subject to its original terms.

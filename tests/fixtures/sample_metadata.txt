@@ -1,0 +1,5 @@
+speaker_01 sample_01 nocodec demo - bonafide notrim progress - - - - -
+speaker_02 sample_02 low_m4a demo - unknown notrim eval - - - - -
+INVALID_RECORD missing_fields
+speaker_03 sample_03 mp3m4a demo - spoof notrim eval test_voice - - - -
+speaker_04 sample_04 nocodec demo - bonafide notrim eval - - - - -

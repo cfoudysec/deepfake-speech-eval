@@ -1,0 +1,7 @@
+sample_01 1.25
+sample_02 abc
+INVALID_RECORD
+sample_03 -0.75
+sample_05 nan
+sample_06 inf
+sample_04 0.0

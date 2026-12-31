@@ -1,0 +1,19 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.DS_Store
+.env
+.env.*
+
+# Research data: download separately
+/data/*
+!/data/README.md
+
+# Local notes and archives
+/*_rationale.md
+/*_acknowledgment.md
+*.zip
